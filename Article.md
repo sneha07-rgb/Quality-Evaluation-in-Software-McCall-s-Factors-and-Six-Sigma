@@ -119,16 +119,6 @@ Maintainability and interoperability allow systems to evolve with business needs
 
 Six Sigma drives continuous improvement to align IT with organizational goals.
 
-Diagram Example
-
-McCall’s Quality Model Categories
-
-                 Software Quality
-                /        |         \
-      Operation       Revision     Transition
-     (Correctness,   (Maintain-   (Portability,
-      Reliability,    ability,     Reusability,
-      Efficiency…)   Flexibility)  Interoperability)
 
 
 Six Sigma DMAIC Cycle
